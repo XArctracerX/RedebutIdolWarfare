@@ -13,6 +13,11 @@ spriteTypes = {
 	}	
 
 	SpriteType = {
+		name = "GFX_KRO_empironii_internal_affairs"
+		texturefile ="gfx/interface/goals/KRO/KRO_empironii_internal_affairs.dds"
+	}
+
+	SpriteType = {
 		name = "GFX_KRO_white_fox_immigrants"
 		texturefile ="gfx/interface/goals/KRO/KRO_white_fox_immigrants.dds"
 	}

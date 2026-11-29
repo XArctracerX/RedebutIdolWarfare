@@ -39,7 +39,7 @@
 	## Internal Affairs ##
 	focus = {
 		id = KRO_empironii_internal_affairs
-		icon = GFX_debug_kizuna_ai
+		icon = GFX_KRO_empironii_internal_affairs
 		cost = 30
 		x = -2
 		y = 1
