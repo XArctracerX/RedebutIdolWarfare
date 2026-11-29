@@ -93,7 +93,7 @@
 
 	focus = {
 		id = KRO_mumeis_fox_sanctuary
-		icon = GFX_debug_kizuna_ai
+		icon = GFX_KRO_mumeis_fox_sanctuary
 		cost = 30
 		x = 0
 		y = 1

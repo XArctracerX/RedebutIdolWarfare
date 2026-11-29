@@ -23,6 +23,11 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_KRO_mumeis_fox_sanctuary"
+		texturefile ="gfx/interface/goals/KRO/KRO_mumeis_fox_sanctuary.dds"
+	}
+
+	SpriteType = {
 	name = "GFX_KRO_address_the_pet_play_allegations"
 	texturefile ="gfx/interface/goals/KRO/KRO_address_the_petplay_allegations.dds"
 	}
