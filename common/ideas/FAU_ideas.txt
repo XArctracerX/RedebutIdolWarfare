@@ -37,7 +37,7 @@ ideas = {
 	   	}
 
 		# Starting #
-		FAU_world_tree_seed = {
+		FAU_world_tree_seed_idea = {
 			allowed = {
 				always = no
 			}
@@ -53,7 +53,7 @@ ideas = {
 			}
 	   	}
 
-		FAU_environmentally_friendly_laws = {
+		FAU_environmentally_friendly_laws_idea = {
 			allowed = {
 				always = no
 			}
@@ -243,7 +243,7 @@ ideas = {
 			}
 	   	}
 
-		FAU_reduce = {
+		FAU_reduce_idea = {
 			allowed = {
 				always = no
 			}
@@ -262,7 +262,7 @@ ideas = {
 	   	}
 
 
-		FAU_reuse = {
+		FAU_reuse_idea = {
 			allowed = {
 				always = no
 			}
@@ -279,7 +279,7 @@ ideas = {
 			}
 		   	}
 
-		FAU_recycle = {
+		FAU_recycle_idea = {
 			allowed = {
 				always = no
 			}
@@ -347,7 +347,7 @@ ideas = {
 			}
 	   	}
 
-		FAU_ornothilogy = {
+		FAU_ornithology_idea = {
 			allowed = {
 				always = no
 			}
@@ -363,7 +363,7 @@ ideas = {
 			}
 	   	}
 
-		FAU_dendrology = {
+		FAU_dendrology_idea = {
 			allowed = {
 				always = no
 			}
@@ -379,7 +379,7 @@ ideas = {
 			}
 	   	}
 
-		FAU_world_tree_sapling = {
+		FAU_world_tree_sapling_idea = {
 			allowed = {
 				always = no
 			}

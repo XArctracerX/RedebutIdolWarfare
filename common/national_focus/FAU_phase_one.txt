@@ -62,7 +62,7 @@
 		}
 	
 		completion_reward = {
-			add_ideas = FAU_world_tree_seed
+			add_ideas = FAU_world_tree_seed_idea
 			country_event = FAU_phase_one.1
 		}
 
@@ -91,7 +91,7 @@
 		}
 	
 		completion_reward = {
-			add_ideas = FAU_environmentally_friendly_laws
+			add_ideas = FAU_environmentally_friendly_laws_idea
 		}
 
 		ai_will_do = {
@@ -237,7 +237,7 @@
 	
 		completion_reward = {
 			swap_ideas = {
-				remove_idea = FAU_environmentally_friendly_laws
+				remove_idea = FAU_environmentally_friendly_laws_idea
 				add_idea = FAU_environmentally_friendly_laws_2
 			}
 		}
@@ -625,7 +625,7 @@
 		}
 	
 		completion_reward = {
-			add_ideas = FAU_reduce	
+			add_ideas = FAU_reduce_idea
 		}
 
 		ai_will_do = {
@@ -708,7 +708,7 @@
 		}
 	
 		completion_reward = {
-			add_ideas = FAU_reuse
+			add_ideas = FAU_reuse_idea
 		}
 
 		ai_will_do = {
@@ -805,7 +805,7 @@
 		}
 	
 		completion_reward = {
-			add_ideas = FAU_recycle
+			add_ideas = FAU_recycle_idea
 		}
 
 		ai_will_do = {
@@ -1002,7 +1002,7 @@
 		}
 	
 		completion_reward = {
-			add_ideas = FAU_ornothilogy
+			add_ideas = FAU_ornithology_idea
 			add_tech_bonus = {
 				#name = x
 				bonus = 1
@@ -1084,7 +1084,7 @@
 		}
 	
 		completion_reward = {
-			add_ideas = FAU_dendrology
+			add_ideas = FAU_dendrology_idea
 			army_experience = 50
 		}
 
@@ -1152,8 +1152,8 @@
 	
 		completion_reward = {
 			swap_ideas = {
-				remove_idea = FAU_world_tree_seed
-				add_idea = FAU_world_tree_sapling
+				remove_idea = FAU_world_tree_seed_idea
+				add_idea = FAU_world_tree_sapling_idea
 			}
 		}
 

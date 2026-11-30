@@ -875,7 +875,7 @@
 
 	focus = {
 		id = KRO_open_up_to_trade
-		icon = GFX_debug_kizuna_ai
+		icon = GFX_KRO_open_up_to_trade
 		cost = 30
 		x = -1
 		y = 1

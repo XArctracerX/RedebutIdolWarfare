@@ -60,7 +60,9 @@ bookmarks = {
 			}
 
 			focuses = {
-				
+				FAU_let_the_yapping_commence
+				FAU_world_tree_seed
+				FAU_faunamart_lottery
 			}
 		}
 
