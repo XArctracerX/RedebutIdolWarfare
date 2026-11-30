@@ -728,7 +728,7 @@ technologies = {
 		start_year = 2026
 		folder = {
 			name = infantry_folder
-			position = { x = 3 y = @1936 }
+			position = { x = 4 y = @2026 }
 		}
 		
 		categories = {
@@ -757,7 +757,7 @@ technologies = {
 		start_year = 2029
 		folder = {
 			name = infantry_folder
-			position = { x = 3 y = @1939 }
+			position = { x = 4 y = @2029 }
 		}
 		
 		categories = {
@@ -781,7 +781,7 @@ technologies = {
 		start_year = 2033
 		folder = {
 			name = infantry_folder
-			position = { x = 3 y = @1943 }
+			position = { x = 4 y = @2033 }
 		}
 		
 		categories = {
