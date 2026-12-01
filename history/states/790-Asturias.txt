@@ -5,6 +5,10 @@ state={
 	history={
 		owner = CAL
 		add_core_of = CAL
+
+	resources={
+		coal=9
+	}
 		
 		victory_points = {
 			11707 3

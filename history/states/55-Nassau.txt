@@ -3,6 +3,10 @@ state={
 	id=55
 	name="STATE_55"
 
+	resources={
+		coal=14
+	}
+
 	history={
 		owner = IMM
 		add_core_of = IMM

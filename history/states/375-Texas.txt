@@ -12,6 +12,7 @@ state={
 		aluminium=50 # was: 96
 		steel = 6 #added some steel because she starts with none
 		rubber = 2 #added some rubber because she starts with none
+		coal=16
 	}
 
 

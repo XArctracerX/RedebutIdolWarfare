@@ -6,6 +6,10 @@ state={
 	
 	state_category = pastoral
 
+	resources={
+		coal=5
+	}
+
 	history={
 		owner = RED
 		add_core_of = RED

@@ -9,6 +9,7 @@ state={
 	resources={
 		steel=21 # was: 36
 	}
+	coal=44
 
 	history={
 		owner = PEN

@@ -1,6 +1,11 @@
 state={
 	id=852
 	name="STATE_852"
+
+	resources={
+		coal=3
+	}
+
 	provinces={
 		11735 11564
 	}

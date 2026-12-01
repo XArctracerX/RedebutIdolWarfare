@@ -2,6 +2,10 @@ state={
 	id=35
 	name="STATE_35"
 
+	resources={
+		coal=15
+	}
+
 	history={
 		owner = FRK
 		add_core_of = FRK

@@ -5,6 +5,10 @@ state={
 	manpower = 2646247
 	
 	state_category = city
+	resources={
+		steel=60 # was: 112
+		coal=12
+	}
 
 	history={
 		owner = RIH

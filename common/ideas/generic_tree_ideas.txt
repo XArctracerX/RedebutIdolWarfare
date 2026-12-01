@@ -519,7 +519,7 @@ ideas = {
 			removal_cost = -1
 
 			modifier = {
-				experience_gain_army = 0.03
+				experience_gain_army = 0.3
 			}
 	   	}
 	}

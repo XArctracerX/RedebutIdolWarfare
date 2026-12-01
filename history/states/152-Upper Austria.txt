@@ -5,6 +5,10 @@ state={
 	manpower = 1790377
 	
 	state_category = city
+
+	resources={
+		coal=7
+	}
 	
 	resources={
 		steel=8

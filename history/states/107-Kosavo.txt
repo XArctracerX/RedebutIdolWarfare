@@ -2,6 +2,10 @@ state={
 	id=107
 	name="STATE_107"
 
+	resources={
+		coal=7
+	}
+
 	history={
 		owner = MAH
 		add_core_of = MAH

@@ -4,6 +4,10 @@ state={
 	manpower = 1247823
 	
 	state_category = rural
+
+	resources={
+		coal=3
+	}
 	
 	history={
 		owner = MAI

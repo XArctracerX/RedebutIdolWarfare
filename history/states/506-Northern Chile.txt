@@ -4,6 +4,11 @@ state={
 	provinces={
 		5146 5171 8913 12994 13302 
 	}
+
+	resources={
+		coal=4
+	}
+
 	history={
 		owner = RED
 		add_core_of = RED
