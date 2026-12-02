@@ -6,6 +6,10 @@ state={
 	
 	state_category = rural
 
+	resources={
+		coal=3
+	}
+
 	history={
 		owner = SAY
 		add_core_of = SAY

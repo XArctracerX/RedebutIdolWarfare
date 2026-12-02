@@ -6,6 +6,10 @@ state={
 	
 	state_category = city
 
+	resources={
+		coal=103
+	}
+
 	history={
 		owner = NIM
 		add_core_of = NIM

@@ -2,6 +2,10 @@ state={
 	id=430
 	name="STATE_430"
 
+	resources={
+		coal=1
+	}
+
 	history={
 		owner = MIT
 		add_core_of = MIT

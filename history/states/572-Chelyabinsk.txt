@@ -6,6 +6,10 @@ state={
 	
 	state_category = town
 
+	resources={
+		coal=14
+	}
+
 	history={
 		owner = QUT
 		add_core_of = QUT

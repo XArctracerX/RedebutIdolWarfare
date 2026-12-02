@@ -4,6 +4,7 @@ state={
 	resources={
 		rubber=70.000
 		oil=10.000
+		coal=4
 	}
 	history={
 		owner = VMP

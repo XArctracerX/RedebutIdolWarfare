@@ -7,6 +7,11 @@ state={
 	manpower=324685
 	buildings_max_level_factor=1.000
 	state_category=pastoral
+
+	resources={
+		coal=4
+	}
+
 	history={
 		owner = QLU
 		add_core_of = QLU

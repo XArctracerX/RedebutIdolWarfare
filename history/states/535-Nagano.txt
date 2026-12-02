@@ -8,6 +8,7 @@ state={
 	resources={
 		steel = 27
 		tungsten = 4
+		coal = 3
 	}
 
 	history={

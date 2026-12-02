@@ -3,6 +3,10 @@ state={
 	id=978
 	name="STATE_978"
 
+	resources={
+		coal=5
+	}
+
 	history={
 		owner = VMP
 		add_core_of = VMP
