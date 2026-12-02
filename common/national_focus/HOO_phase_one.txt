@@ -35,6 +35,7 @@
 		}
 	
 		completion_reward = {
+			add_political_power = 100
 		}
 
 		ai_will_do = {
@@ -62,6 +63,16 @@
 		}
 	
 		completion_reward = {
+			291 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			291 = {
+				add_extra_state_shared_building_slots = 2
+			}			
 		}
 
 		ai_will_do = {
@@ -88,6 +99,7 @@
 		}
 	
 		completion_reward = {
+			add_ideas = HOO_owl_city_theme_park
 		}
 
 		ai_will_do = {
@@ -114,6 +126,7 @@
 		}
 	
 		completion_reward = {
+			add_war_support = 0.15
 		}
 
 		ai_will_do = {
@@ -143,6 +156,7 @@
 		}
 	
 		completion_reward = {
+			add_ideas = HOO_printer_destruction_campaign
 		}
 
 		ai_will_do = {
@@ -169,6 +183,10 @@
 		}
 	
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = HOO_owl_city_theme_park
+				add_idea = HOO_failed_theme_park_recovery_fund
+			}
 		}
 
 		ai_will_do = {
@@ -198,6 +216,12 @@
 		}
 	
 		completion_reward = {
+			add_stability = 0.15
+			add_war_support = 0.1
+			swap_ideas = {
+				remove_idea = HOO_owl_city_theme_park
+				add_idea = HOO_owl_city_theme_park_2
+			}
 		}
 
 		ai_will_do = {
@@ -224,6 +248,36 @@
 		}
 	
 		completion_reward = {
+			291 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			291 = {
+				add_extra_state_shared_building_slots = 2
+			}	
+			1048 = {
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			1048 = {
+				add_extra_state_shared_building_slots = 2
+			}	
+			1045 = {
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			1045 = {
+				add_extra_state_shared_building_slots = 1
+			}			
 		}
 
 		ai_will_do = {
@@ -914,7 +968,166 @@
 		}
 	}
 
-	## Remembering Chain ##
+	## Rember Path ##
+	focus = {
+		id = HOO_rember_1
+		icon = GFX_debug_kizuna_ai
+		cost = 30
+		x = 26
+		y = 1
 
+		search_filters = {
+		}
+		
+		available = {
+			threat > 0.2
+		}
 
+  		complete_national_focus = {
+       		threat > 0.2
+    	}
+	
+		completion_reward = {
+			add_stability = -0.1
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = HOO_rember_2
+		icon = GFX_debug_kizuna_ai
+		cost = 30
+		x = 0
+		y = 1
+		relative_position_id = HOO_rember_1
+		prerequisite = {
+			focus = HOO_rember_1
+		}
+
+		search_filters = {
+		}
+		
+		available = {
+			threat > 0.4
+		}
+	
+		completion_reward = {
+			add_stability = -0.1
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = HOO_rember_3
+		icon = GFX_debug_kizuna_ai
+		cost = 30
+		x = 0
+		y = 1
+		relative_position_id = HOO_rember_2
+		prerequisite = {
+			focus = HOO_rember_2
+		}
+
+		search_filters = {
+		}
+		
+		available = {
+			threat > 0.6
+		}
+	
+		completion_reward = {
+			add_stability = -0.1
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = HOO_rember_4
+		icon = GFX_debug_kizuna_ai
+		cost = 30
+		x = 0
+		y = 1
+		relative_position_id = HOO_rember_3
+		prerequisite = {
+			focus = HOO_rember_3
+		}
+
+		search_filters = {
+		}
+		
+		available = {
+			threat > 0.8
+		}
+	
+		completion_reward = {
+			add_stability = -0.1
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = HOO_rember_4
+		icon = GFX_debug_kizuna_ai
+		cost = 30
+		x = 0
+		y = 1
+		relative_position_id = HOO_rember_3
+		prerequisite = {
+			focus = HOO_rember_3
+		}
+
+		search_filters = {
+		}
+		
+		available = {
+			threat > 0.8
+		}
+	
+		completion_reward = {
+			add_stability = -0.1
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+	}
+
+	focus = {
+		id = HOO_i_rember
+		icon = GFX_debug_kizuna_ai
+		cost = 30
+		x = 0
+		y = 1
+		relative_position_id = HOO_rember_4
+		prerequisite = {
+			focus = HOO_rember_4
+		}
+
+		search_filters = {
+		}
+		
+		available = {
+			threat > 1
+		}
+	
+		completion_reward = {
+			
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+	}
 }

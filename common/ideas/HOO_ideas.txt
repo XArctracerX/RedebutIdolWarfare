@@ -1,0 +1,81 @@
+ideas = {
+    country = {
+		### Starting Ideas ###
+		### Phase One Ideas ###	
+		## Theme Park Path ##		
+		HOO_owl_city_theme_park = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_dockyard_factor = 0.1
+			}
+	   	}
+
+		HOO_printer_destruction_campaign = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				conversion_cost_civ_to_mil_factor = -0.1
+				air_strategic_bomber_bombing_factor = 0.2
+			}
+	   	}
+
+		HOO_failed_theme_park_recovery_fund = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_dockyard_factor = 0.1
+				consumer_goods_factor = -0.1
+				industry_repair_factor = 0.1
+				production_speed_buildings_factor = 0.1
+			}
+	   	}
+
+		HOO_owl_city_theme_park_2 = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_speed_dockyard_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.2
+			}
+	   	}
+	}
+}

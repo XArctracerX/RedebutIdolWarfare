@@ -7,6 +7,12 @@ HOO_ADJ:0 "Hooman"
 
 #### Ideas ####
 ### Starting ###
+### Phase One Ideas ###	
+## Theme Park Path ##	
+HOO_owl_city_theme_park:0 "Owl City Theme Park"
+HOO_printer_destruction_campaign:0 "Printer Destruction Campaign"
+HOO_failed_theme_park_recovery_fund:0 "Failed Theme Park Recovery Fund"
+HOO_owl_city_theme_park_2:0 "Owl City Theme Park"
 
 #### Focus Tree #### 
 ### Phase One ###
@@ -82,6 +88,17 @@ HOO_research_egyptian_wonders:0 "Research Egyptian Wonders"
 ## Google Capstone ##
 HOO_i_need_to_google_something:0 "I need to google something"
   HOO_i_need_to_google_something_desc:0 ""
+## Rember Path ##
+HOO_rember_1:0 "Rember I"
+  HOO_rember_1_desc:0 ""
+HOO_rember_2:0 "Rember II"
+  HOO_rember_2_desc:0 ""
+HOO_rember_3:0 "Rember III"
+  HOO_rember_3_desc:0 ""
+HOO_rember_4:0 "Rember IV"
+  HOO_rember_4_desc:0 ""
+HOO_i_rember:0 "I Rember"
+  HOO_i_rember_desc:0 ""
 
 #### Events #### 
 ### Phase One ###
