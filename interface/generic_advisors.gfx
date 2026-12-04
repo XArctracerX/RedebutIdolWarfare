@@ -1,0 +1,8 @@
+spriteTypes = {
+
+	SpriteType = {
+		name = "GFX_idea_generic_silent_workhorse"
+		texturefile ="gfx/interface/ideas/idea_generic_silent_workhorse.dds"
+	}		
+
+}
