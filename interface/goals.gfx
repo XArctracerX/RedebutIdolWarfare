@@ -49,6 +49,11 @@ spriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_KRO_that_wasnt_so_bad"
+		texturefile ="gfx/interface/goals/KRO/KRO_that_wasnt_so_bad.dds"
+	}
+
+	SpriteType = {
 		name = "GFX_KRO_one_chip_challenge"
 		texturefile ="gfx/interface/goals/KRO/KRO_one_chip_challenge.dds"
 	}
