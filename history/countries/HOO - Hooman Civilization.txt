@@ -92,17 +92,26 @@ set_politics = {
 recruit_character = HOO_nanashi_mumei
 # Ideology #
 ## Advisors ##
+recruit_character = HOO_friend
+recruit_character = HOO_vilhelm_vanderbos
+recruit_character = HOO_hyuni
+recruit_character = HOO_odette_mori
 ## Scientists ##
 # Nuclear #
 # Naval #
 # Air #
 # Land #
+## Theorists ##
+recruit_character = HOO_clio_aite
 ## Chiefs ##
 # Army #
+recruit_character = HOO_mihkita
 # Navy #
 # Air #
+recruit_character = HOO_tabi_noji
 ## High Command ##
 # Army #
+recruit_character = HOO_single
 # Navy #
 # Air #
 ## Generals ##

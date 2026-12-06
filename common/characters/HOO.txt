@@ -26,11 +26,152 @@ characters = {
 
 	# Ideology #
 	## Advisors ##
+	HOO_friend = {
+		name = "Friend"
+		portraits = {
+			army = {
+				large = "gfx/leaders/HOO/portrait_HOO_friend.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_friend_idea.dds"
+			}
+			civilian = {
+				large = "gfx/leaders/HOO/portrait_HOO_friend.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_friend_idea.dds"
+			}
+		}
+
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HOO_friend
+			ledger = civilian
+			allowed = {
+				original_tag = HOO
+			}
+			
+			traits = {
+				RIW_beloved_mascot 
+			}
+		}	
+	}
+
+	HOO_vilhelm_vanderbos = {
+		name = "Vilhelm Vanderbos"
+		portraits = {
+			army = {
+				large = "gfx/leaders/HOO/portrait_HOO_vilhelm_vanderbos.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_vilhelm_vanderbos_idea.dds"
+			}
+			civilian = {
+				large = "gfx/leaders/HOO/portrait_HOO_vilhelm_vanderbos.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_vilhelm_vanderbos_idea.dds"
+			}
+		}
+
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HOO_vilhelm_vanderbos
+			ledger = civilian
+			allowed = {
+				original_tag = HOO
+			}
+			
+			traits = {
+				RIW_beloved_mascot 
+			}
+		}	
+	}
+
+	HOO_hyuni = {
+		name = "Hyuni"
+		portraits = {
+			army = {
+				large = "gfx/leaders/HOO/portrait_HOO_hyuni.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_hyuni_idea.dds"
+			}
+			civilian = {
+				large = "gfx/leaders/HOO/portrait_HOO_hyuni.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_hyuni_idea.dds"
+			}
+		}
+
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HOO_hyuni
+			ledger = civilian
+			allowed = {
+				original_tag = HOO
+			}
+			
+			traits = {
+				RIW_beloved_mascot 
+			}
+		}	
+	}
+
+	HOO_odette_mori = {
+		name = "Odette Mori"
+		portraits = {
+			army = {
+				large = "gfx/leaders/HOO/portrait_HOO_odette_mori.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_odette_mori_idea.dds"
+			}
+			civilian = {
+				large = "gfx/leaders/HOO/portrait_HOO_odette_mori.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_odette_mori_idea.dds"
+			}
+		}
+
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = HOO_odette_mori
+			ledger = civilian
+			allowed = {
+				original_tag = HOO
+			}
+			
+			traits = {
+				RIW_beloved_mascot 
+			}
+		}	
+	}
+
 	## Scientists ##
 	# Nuclear #
 	# Naval #
 	# Air #
 	# Land #
+	## Theorists ##
+	HOO_clio_aite = {
+		name = "Clio Aite"
+		portraits = {
+			army = {
+				large = "gfx/leaders/HOO/portrait_HOO_clio_aite.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_clio_aite_idea.dds"
+			}
+			civilian = {
+				large = "gfx/leaders/HOO/portrait_HOO_clio_aite.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_clio_aite_idea.dds"
+			}
+		}
+		
+		advisor = {
+			cost = 150
+			slot = theorist
+			idea_token = HOO_clio_aite
+			ledger = civilian
+			allowed = {
+				original_tag = HOO
+			}
+			
+			traits = {
+				military_theorist
+			}
+		}	
+	}
+
 	## Chiefs ##
 	# Army #
 	# Navy #
