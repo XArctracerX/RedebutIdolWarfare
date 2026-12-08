@@ -374,5 +374,26 @@ leader_traits = {
 	### Middle East Traits ###
 	## HOO Traits ##
 	# Starting #
+	HOO_historian = {
+		random = no
+
+		land_mastery_gain_factor = 0.1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}		
+
+	HOO_noble_owl = {
+		random = no
+
+		party_popularity_stability_factor = 0.3
+		war_stability_factor = 0.2
+		stability_factor = 0.1
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}			
 
 }

@@ -3,7 +3,7 @@
 
 every_possible_country = {
 	limit = {
-		OR = { original_tag = KRO original_tag = FAU original_tag = HOO
+		NOT = { original_tag = KRO original_tag = FAU original_tag = HOO
 		}
 	}
 	# generic political advisors

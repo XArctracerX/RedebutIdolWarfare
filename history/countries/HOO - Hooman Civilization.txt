@@ -108,10 +108,10 @@ recruit_character = HOO_clio_aite
 recruit_character = HOO_mihkita
 # Navy #
 # Air #
-recruit_character = HOO_tabi_noji
+recruit_character = HOO_single
 ## High Command ##
 # Army #
-recruit_character = HOO_single
+recruit_character = HOO_tabi_noji
 # Navy #
 # Air #
 ## Generals ##

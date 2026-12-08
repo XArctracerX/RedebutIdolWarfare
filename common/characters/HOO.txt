@@ -77,7 +77,7 @@ characters = {
 			}
 			
 			traits = {
-				RIW_beloved_mascot 
+				HOO_noble_owl
 			}
 		}	
 	}
@@ -105,7 +105,7 @@ characters = {
 			}
 			
 			traits = {
-				RIW_beloved_mascot 
+				AUS_minister_of_education
 			}
 		}	
 	}
@@ -133,7 +133,7 @@ characters = {
 			}
 			
 			traits = {
-				RIW_beloved_mascot 
+				SWE_minister_of_transport
 			}
 		}	
 	}
@@ -167,17 +167,126 @@ characters = {
 			}
 			
 			traits = {
-				military_theorist
+				HOO_historian
 			}
 		}	
 	}
 
 	## Chiefs ##
 	# Army #
+	HOO_mihkita = {
+		name = "mihkita"
+		portraits = {
+			army = {
+				large = "gfx/leaders/HOO/portrait_HOO_mihkita.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_mihkita_idea.dds"
+			}
+			civilian = {
+				large = "gfx/leaders/HOO/portrait_HOO_mihkita.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_mihkita_idea.dds"
+			}
+		}
+
+		advisor = {
+			cost = 100
+			slot = army_chief
+			idea_token = HOO_mihkita
+			ledger = army
+			allowed = {
+				original_tag = HOO
+			}
+			
+			traits = {
+				army_chief_organizational_2
+			}
+		}	
+
+		field_marshal = {
+			traits = { organizer skilled_staffer }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 5
+			logistics_skill = 5
+		}
+	}
 	# Navy #
 	# Air #
+	HOO_single = {
+		name = "Single"
+		portraits = {
+			army = {
+				large = "gfx/leaders/HOO/portrait_HOO_single.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_single_idea.dds"
+			}
+			civilian = {
+				large = "gfx/leaders/HOO/portrait_HOO_single.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_single_idea.dds"
+			}
+		}
+
+		advisor = {
+			cost = 100
+			slot = air_chief
+			idea_token = HOO_single
+			ledger = air
+			allowed = {
+				original_tag = HOO
+			}
+			
+			traits = {
+				air_chief_ground_support_2
+			}
+		}	
+
+		corps_commander = {
+			traits = { politically_connected }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+
+
 	## High Command ##
 	# Army #
+	HOO_tabi_noji = {
+		name = "Tabi Noji"
+		portraits = {
+			army = {
+				large = "gfx/leaders/HOO/portrait_HOO_tabi_noji.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_tabi_noji_idea.dds"
+			}
+			civilian = {
+				large = "gfx/leaders/HOO/portrait_HOO_tabi_noji.dds"
+				small = "gfx/interface/advisors/HOO/portrait_HOO_tabi_noji_idea.dds"
+			}
+		}
+			advisor = {
+			cost = 100
+			slot = high_command
+			idea_token = HOO_tabi_noji
+			ledger = army
+			allowed = {
+				original_tag = HOO
+			}
+			
+			traits = {
+				army_chief_planning_2
+			}
+		}	
+
+		corps_commander = {
+			traits = {  }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 2
+		}
+	}
 	# Navy #
 	# Air #
 	## Generals ##
